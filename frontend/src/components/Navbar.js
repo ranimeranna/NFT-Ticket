@@ -82,6 +82,7 @@ export default function Navbar() {
     { label: "Revente", href: "/market" },
     { label: "Mes billets", href: "/tickets" },
     { label: "Organiser", href: "/create" },
+    { label: "Chain", href: "/explorer" },
   ];
 
   function isActive(href) {
